@@ -2,13 +2,13 @@ fx use [Project](https://github.com/metrue/fx/projects) to manage the developmen
 
 ### Local Development 
 
-#### Environment Requirements
+* Environment Requirements
 
 * Docker: make sure [Docker](https://docs.docker.com/engine/installation/) installed and running on your server.
 * dep: fx project uses [dep](https://github.com/golang/dep) to do the golang dependency management.
 * protoc / grpc: Used for RPC and types definition (See a [setup script](https://gist.github.com/muka/4cc42c478b2699f0969450a1ec1ce44c) example)
 
-#### How to
+* Build & Test
 
 ```
 $ git clone https://github.com/metrue/fx
@@ -21,5 +21,9 @@ Then you can build and test:
 $ make build
 $ ./build/fx -h
 ```
+
+* Open Pull Request
+
+Wellcome.
 
 
