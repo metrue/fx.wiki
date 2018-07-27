@@ -27,14 +27,14 @@ GLOBAL OPTIONS:
    --version, -v  print the version
 ```
 
-## Start fx server
+### Start fx server
 
 ```
 fx serve
 ```
 It may take minutes since `fx` needs to download some basic [docker images](https://github.com/metrue/fx/tree/master/assets/dockerfiles).
 
-## Write a function
+### Write a function
 
 You can check out [examples](https://github.com/metrue/fx/tree/master/examples/functions) for reference. Let's write a function as an example,  it calculates the sum of two numbers then returns:
 
@@ -45,14 +45,14 @@ module.exports = (input) => {
 ```
 Then save it to a file `sum.js`.
 
-## Deploy your function as a service
+### Deploy your function as a service
 
 ```
 fx up ./examples/functions/func.js
 ```
 if everything ok, you will get an `url` for service.
 
-## Test your service
+### Test your service
 
 then you can test your service:
 ```
