@@ -20,7 +20,7 @@ wget -qO- https://raw.githubusercontent.com/metrue/fx/master/scripts/install.sh 
 ```
 
 fx will be installed into /usr/local/bin, if fx not found after installation, you may need to checkout if `/usr/local/bin/fx` exists.
-sometimes you may need `source ~/.zshrc` or `source ~/.bashrc` to make fx available on $PAHT.
+sometimes you may need `source ~/.zshrc` or `source ~/.bashrc` to make fx available on `$PAHT`.
 
 * Window
 
